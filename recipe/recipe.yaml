@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.17.1"
+  version: "0.18.1"
 
 package:
   name: cue
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/cue-lang/cue/archive/v${{ version }}.tar.gz
-  sha256: 32279a50fdd37223ce66a1864d38914c7938e6378e256ff1ec8bb7a7be0bb0fc
+  sha256: 606cfb3f5abbcf9b21818b0a71a12f2d1e78d5b22baf9316c48d3b1246c32d1c
 
 build:
   number: 0
